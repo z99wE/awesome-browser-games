@@ -47,6 +47,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
 - [Wikle](https://www.wikle.io/) - `Trivia` `Daily` - Race between Wikipedia articles using only the links inside each one.
 - [WordleLike](https://wordlelike.com/) - `Puzzle` `Word` `Casual` - Daily games: Wordle, Word Hurdle, Mini Crossword, Word Search, Anagram.
+- [Zuzeee](https://www.reddit.com/r/zuzeee_daily/) `Puzzle` `Daily` - Draw one line across every tile of a shared daily board; playable inside a Reddit post.
 
 ## Multiplayer
 
